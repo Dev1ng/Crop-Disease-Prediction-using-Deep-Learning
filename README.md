@@ -1,4 +1,4 @@
-# 🌿 Crop Disease Detection Using CNN
+# 🌿 Crop Disease Prediction Using Deep Learning
 
 A Deep Learning system that identifies crop diseases from leaf images using a custom Convolutional Neural Network, paired with a FastAPI web application for real-time inference and treatment recommendations.
 
@@ -139,7 +139,7 @@ flowchart TD
 ## 🗂️ Repository Structure
 
 ```
-Crop-Disease-Detection-Using-CNN/
+Crop-Disease-Prediction-using-Deep-Learning/
 ├── app/
 │   ├── main.py              # FastAPI application entry point
 │   ├── requirements.txt     # Backend dependencies
